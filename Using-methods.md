@@ -23,7 +23,7 @@ As you can see, ``method: CREATE`` is not required, and the above model will be 
 
 <a name="update"/>
 ## UPDATE
-Unsurprisingly, the **UPDATE** method indicates that the SQL ``UPDATE`` verb be used to modify an existing entry in the database, based on a **where** sub-mapping. This **where** mapping simply reads key/values as *column name*/*constraint value* for a given DB row. Everything else in the model is used to update that particular row.
+Unsurprisingly, the **UPDATE** method indicates that the SQL ``UPDATE`` verb be used to modify an existing entry in the database, based on a **where** sub-mapping. This **where** mapping simply reads keys/values as *column names/constraint values* for a given DB row. Everything else in the model is used to update that particular row.
 
 ### Example
 ```yml
