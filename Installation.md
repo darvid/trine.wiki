@@ -13,7 +13,7 @@ Python should come pre-installed on most Linux distributions, and it can be inst
 ### On Windows
 An installer for setuptools can be downloaded [here](http://pypi.python.org/packages/2.7/s/setuptools/setuptools-0.6c11.win32-py2.7.exe).
 
-## Step 2. Install ``pip``
+## Step 2. Installing ``pip``
 
 ### On Linux
 ``# curl https://raw.github.com/pypa/pip/master/contrib/get-pip.py | python``
