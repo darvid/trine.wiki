@@ -1,7 +1,7 @@
 *Methods* in **Trine** are flags which basically determine which SQL verb (``INSERT`` or ``UPDATE``) is used to manipulate entities in the database. The current **method** options are:
 
 * [``CREATE``](#create) - performs an ``INSERT`` (or ``UPDATE`` if the row already exists)
-* [``UPDATE``](#update) - performs a ``UPDATE`` on an existing row, based on a **where** mapping
+* [``UPDATE``](#update) - performs an ``UPDATE`` on an existing row, based on a **where** mapping
 * [``MERGE``](#merge) - copies all columns from an existing row (found with a **merge-from** mapping) into a new row, with optional overridden columns
 
 <a name="create"/>
