@@ -14,4 +14,6 @@ Welcome to the Trine wiki!
      host: localhost
      world_db: world
    ```
-4. Start creating schemas for your mall, custom items, or whatever else you need that's going to be database-bound. Once you're done, run ``trine -w /path/to/working/directory <yaml file name without extension|all> [dml|execute]`` - ``dml`` outputs the SQL to stdout, while ``execute`` naturally executes all queries on the database.
+4. Start creating schemas for your mall, custom items, or whatever else you need that's going to be database-bound. Once you're done, run ``trine -w /path/to/working/dir <filename without extension|all> [dml|execute]``.
+
+   The ``dml`` argument outputs the SQL to stdout, while ``execute`` naturally executes all queries on the database.
